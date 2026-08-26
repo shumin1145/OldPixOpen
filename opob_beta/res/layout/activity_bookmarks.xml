@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:id="@+id/top_bar"
+        style="@style/TopBar">
+
+        <Button
+            android:id="@+id/btn_back"
+            style="@style/TopBarButton"
+            android:text="@string/back" />
+
+        <TextView
+            android:id="@+id/title"
+            style="@style/TopBarTitle"
+            android:text="@string/tab_bookmarks" />
+    </LinearLayout>
+
+    <GridView
+        android:id="@+id/grid"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/top_bar"
+        android:numColumns="3"
+        android:horizontalSpacing="2dp"
+        android:verticalSpacing="2dp"
+        android:stretchMode="columnWidth"
+        android:gravity="center"
+        android:listSelector="@drawable/btn_transparent" />
+
+    <TextView
+        android:id="@+id/empty"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:text="@string/loading"
+        android:textColor="@color/text_secondary"
+        android:textSize="16sp"
+        android:visibility="visible" />
+
+</RelativeLayout>

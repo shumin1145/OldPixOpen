@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#0096FA</color>
+    <color name="primary_dark">#007ACC</color>
+    <color name="accent">#FF6B6B</color>
+    <color name="background">#F0F0F0</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+    <color name="divider">#DDDDDD</color>
+    <color name="tab_normal">#88FFFFFF</color>
+    <color name="tab_selected">#FFFFFF</color>
+</resources>

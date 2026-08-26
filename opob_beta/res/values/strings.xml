@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OPOB</string>
+    <string name="detail_title">作品详情</string>
+    <string name="search_title">搜索</string>
+    <string name="settings_title">设置</string>
+    <string name="downloads_title">下载管理</string>
+
+    <string name="tab_home">首页</string>
+    <string name="tab_ranking">排行</string>
+    <string name="tab_search">搜索</string>
+    <string name="tab_bookmarks">收藏</string>
+    <string name="tab_downloads">下载</string>
+    <string name="tab_settings">设置</string>
+
+    <string name="ranking_daily">日榜</string>
+    <string name="ranking_weekly">周榜</string>
+    <string name="ranking_monthly">月榜</string>
+    <string name="ranking_rookie">新人</string>
+    <string name="ranking_original">原创</string>
+    <string name="ranking_offline">离线</string>
+
+    <string name="offline_title">离线缓存</string>
+    <string name="empty_offline">暂无离线缓存作品</string>
+
+    <string name="search_hint">输入关键词</string>
+    <string name="search_go">搜索</string>
+    <string name="search_history">最近搜索</string>
+
+    <string name="load_more">加载更多</string>
+    <string name="loading">加载中…</string>
+    <string name="no_more">没有更多了</string>
+    <string name="retry">重试</string>
+
+    <string name="refresh">刷新</string>
+    <string name="back">返回</string>
+    <string name="bookmark">收藏</string>
+    <string name="bookmarked">已收藏</string>
+    <string name="comments">评论</string>
+    <string name="no_comments">暂无评论</string>
+    <string name="download">下载</string>
+    <string name="download_all">下载全部</string>
+    <string name="open_original">查看原图</string>
+    <string name="share">分享</string>
+
+    <string name="setting_api_base">API 地址</string>
+    <string name="setting_img_proxy">图片代理</string>
+    <string name="setting_direct_mode">直连模式</string>
+    <string name="setting_direct_mode_summary">使用 DoH 解析 + 可用 IP 表</string>
+    <string name="setting_refresh_token">Refresh Token</string>
+    <string name="setting_login">登录</string>
+    <string name="setting_logout">退出登录</string>
+    <string name="setting_auto_login">自动登录</string>
+    <string name="setting_auto_login_summary">启动时自动用已保存的 refresh_token 登录</string>
+
+    <string name="cat_account">账户</string>
+    <string name="cat_network">网络与直连</string>
+    <string name="cat_quality">图片质量</string>
+    <string name="cat_image_load">多图加载</string>
+    <string name="cat_debug">网络调试</string>
+    <string name="cat_about">关于</string>
+    <string name="about_content"><![CDATA[Ciallo～(∠・ω< )⌒★\n欢迎使用(opo)\n如果你感觉这个应用不错，你可以:null\n\n开源链接：https://github.com/shumin1145/OldPixOpen\nQQ交流群：\n231804847\n有什么问题可以反馈哦。\n\n构建日期：8.8]]></string>
+
+    <string name="setting_max_image_load">单次最多加载张数</string>
+
+    <string name="setting_download_quality">下载质量</string>
+    <string name="setting_view_quality">查看质量</string>
+    <string name="setting_download_dir">下载目录</string>
+    <string name="setting_download_dir_summary">留空则使用默认目录 OldPixOpen；可填相对文件夹名或绝对路径</string>
+    <string name="setting_quality_summary">默认均为最低质量，可在老设备上减少内存与流量消耗</string>
+    <string name="quality_low">低</string>
+    <string name="quality_medium">中</string>
+    <string name="quality_high">高</string>
+    <string name="quality_original">原画</string>
+
+    <string name="btn_save">保存</string>
+    <string name="btn_login">登录</string>
+    <string name="btn_test_dns">测试 DoH 解析</string>
+    <string name="btn_view_ip_pool">查看 IP 池</string>
+    <string name="btn_update_ip_pool">更新 IP 池</string>
+    <string name="btn_reset_default">恢复默认</string>
+    <string name="hint_ip_config_url">IP 池配置 URL（可选）</string>
+    <string name="hint_test_host">输入要解析的域名</string>
+
+    <string name="empty">暂无数据</string>
+    <string name="error_network">网络错误</string>
+    <string name="error_parse">解析失败</string>
+
+    <string name="disclaimer_title">使用须知</string>
+    <string name="disclaimer_confirm">确定</string>
+    <string name="disclaimer_deny">拒绝</string>
+    <string name="disclaimer_text">欢迎使用 OldPixOpen（OPO）！
+
+本应用为第三方 Pixiv 客户端，所有图文内容均来自 Pixiv 官方或第三方公开接口，版权归原作者所有，与本应用开发者无关。
+
+为了兼容 Android 2.3 等老设备以及部分特殊的网络环境，本应用内置了“直连模式”“图片代理”“信任所有证书/主机名”等功能。这些功能仅供学习研究、技术交流和个人合法使用，请勿用于违反当地法律法规或平台协议的用途。
+
+应用需要 INTERNET、存储等权限以下载和浏览图片。使用本应用产生的网络流量、账号风险、版权纠纷及一切法律后果，均由用户自行承担。
+
+如果你理解并同意上述说明，请点击“确定”进入应用；点击“拒绝”将直接退出。</string>
+
+    <string name="cat_rating">级别</string>
+    <string name="setting_rating">内容级别</string>
+    <string name="rating_unrestricted">无限制级</string>
+    <string name="rating_mixed">混合</string>
+    <string name="rating_restricted">纯限制级</string>
+    <string name="rating_dialog_title">年龄确认</string>
+    <string name="rating_dialog_message">你即将开启包含限制级（R-18 / 血腥 / 暴力等）内容的显示模式。\n\n本应用内容来自第三方公开接口，你必须年满 18 岁才能浏览此类内容。若你未满 18 岁，或当地法律禁止访问此类内容，请取消并继续使用“无限制级”模式。\n\n点击“同意”表示你已年满 18 岁并自行承担浏览风险；点击“取消”将回到“无限制级”模式。</string>
+
+    <string name="cat_cache">缓存</string>
+    <string name="setting_cache_mode">缓存模式</string>
+    <string name="setting_cache_mode_summary">默认不缓存。切换模式后会立即生效</string>
+    <string name="cache_mode_none">不缓存：所有内容从网络实时加载</string>
+    <string name="cache_mode_normal">缓存：图片启用磁盘缓存，接口数据短期缓存</string>
+    <string name="cache_mode_hard">强力缓存：浏览过的作品自动保存到本地，断网可继续查看</string>
+    <string name="btn_clear_cache">清除缓存</string>
+    <string name="clear_cache_title">清除缓存</string>
+    <string name="clear_cache_message">确定要清除所有缓存吗？包括图片磁盘缓存、接口缓存和强力缓存数据。</string>
+    <string name="clear_cache_done">缓存已清除</string>
+
+    <string name="cat_proxy">代理</string>
+    <string name="setting_proxy_enabled">启用局域网 HTTP 代理</string>
+    <string name="setting_proxy_enabled_summary">老安卓无法使用系统 VPN/代理时，可在此指定同一局域网内其他设备或本机上的 HTTP 代理</string>
+    <string name="setting_proxy_host">代理主机</string>
+    <string name="hint_proxy_host">例如：127.0.0.1 或 192.168.43.1</string>
+    <string name="setting_proxy_port">代理端口</string>
+    <string name="hint_proxy_port">例如：7890、8080</string>
+    <string name="btn_show_proxy_auth">显示代理认证(用户名/密码)</string>
+    <string name="btn_hide_proxy_auth">隐藏代理认证</string>
+    <string name="setting_proxy_username">用户名</string>
+    <string name="hint_proxy_username">代理账号（一般留空）</string>
+    <string name="setting_proxy_password">密码</string>
+    <string name="hint_proxy_password">代理密码（不是 WiFi 热点密码！一般留空）</string>
+    <string name="btn_test_proxy">测试连接</string>
+    <string name="btn_save_proxy">保存设置</string>
+    <string name="proxy_help_text">使用说明：
+1. 在另一台设备（如电脑或已安装代理软件的手机）上开启 HTTP 代理，并确保代理监听 0.0.0.0（允许局域网访问）。
+2. 将代理所在设备的局域网 IP 填入“代理主机”，端口填入“代理端口”。常见端口如 Clash 默认 7890、v2rayN 默认 10809、TinyProxy 默认 8888。
+3. 如果代理软件启用了身份验证，再展开“显示代理认证”填写用户名和密码；一般家庭局域网自用可留空。
+4. 点击“测试连接”确认能连上代理；如果连不上，请检查两台设备是否在同一 Wi-Fi/局域网、IP 和端口是否填对、代理是否允许局域网连接。
+5. 保存后所有网络请求（API、图片、下载）会立即通过该代理。
+
+注意：本应用只支持 HTTP 代理，不支持 SOCKS5；部分代理软件需要手动打开“允许局域网连接”选项。</string>
+</resources>

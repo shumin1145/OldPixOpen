@@ -1,0 +1,22 @@
+# ===== 签名私钥：切勿提交到公开仓库 =====
+pixivlite.keystore
+*.keystore
+*.jks
+*.p12
+*.pfx
+
+# ===== 构建产物 =====
+bin/
+obj/
+gen/
+*.apk
+*.aab
+*.idsig
+kt_out.txt
+kt_err.txt
+
+# ===== 本地配置 =====
+local.properties
+gradle.properties
+*.iml
+.idea/

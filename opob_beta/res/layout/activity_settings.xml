@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:id="@+id/top_bar"
+        style="@style/TopBar">
+
+        <Button
+            android:id="@+id/btn_back"
+            style="@style/TopBarButton"
+            android:text="&lt;" />
+
+        <TextView
+            style="@style/TopBarTitle"
+            android:text="@string/settings_title" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/top_bar">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- 账户 -->
+            <TextView
+                style="@style/SettingCategory"
+                android:text="@string/cat_account" />
+
+            <LinearLayout style="@style/SettingCard">
+
+                <TextView
+                    style="@style/SettingLabel"
+                    android:text="@string/setting_refresh_token" />
+
+                <EditText
+                    android:id="@+id/refresh_token"
+                    style="@style/SettingEdit"
+                    android:hint="refresh_token" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btn_save_token"
+                        style="@style/SettingButtonHalf"
+                        android:text="@string/btn_login" />
+
+                    <Button
+                        android:id="@+id/btn_logout"
+                        style="@style/SettingButtonHalf"
+                        android:text="@string/setting_logout" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/login_status"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+
+                <CheckBox
+                    android:id="@+id/cb_auto_login"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/setting_auto_login"
+                    android:textColor="@color/text_primary" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/setting_auto_login_summary"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <!-- 图片质量 -->
+            <TextView
+                style="@style/SettingCategory"
+                android:text="@string/cat_quality" />
+
+            <LinearLayout style="@style/SettingCard">
+
+                <TextView
+                    style="@style/SettingLabel"
+                    android:text="@string/setting_download_quality" />
+
+                <Spinner
+                    android:id="@+id/spinner_download_quality"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    style="@style/SettingLabel"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/setting_view_quality" />
+
+                <Spinner
+                    android:id="@+id/spinner_view_quality"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/setting_quality_summary"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+
+                <TextView
+                    style="@style/SettingLabel"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/setting_download_dir" />
+
+                <EditText
+                    android:id="@+id/download_dir"
+                    style="@style/SettingEdit"
+                    android:hint="OldPixOpen" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/setting_download_dir_summary"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btn_save_download_dir"
+                    style="@style/SettingButton"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/btn_save" />
+            </LinearLayout>
+
+            <!-- 多图加载 -->
+            <TextView
+                style="@style/SettingCategory"
+                android:text="@string/cat_image_load" />
+
+            <LinearLayout style="@style/SettingCard">
+
+                <TextView
+                    style="@style/SettingLabel"
+                    android:text="@string/setting_max_image_load" />
+
+                <Spinner
+                    android:id="@+id/spinner_max_image_load"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="进入多页作品时，一次最多加载指定张数，超出部分不加载，可减少老设备内存占用"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <!-- 缓存 -->
+            <TextView
+                style="@style/SettingCategory"
+                android:text="@string/cat_cache" />
+
+            <LinearLayout style="@style/SettingCard">
+
+                <TextView
+                    style="@style/SettingLabel"
+                    android:text="@string/setting_cache_mode" />
+
+                <Spinner
+                    android:id="@+id/spinner_cache_mode"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" />
+
+                <TextView
+                    android:id="@+id/cache_mode_summary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/setting_cache_mode_summary"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btn_clear_cache"
+                    style="@style/SettingButton"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/btn_clear_cache" />
+            </LinearLayout>
+
+            <!-- 级别 -->
+            <TextView
+                style="@style/SettingCategory"
+                android:text="@string/cat_rating" />
+
+            <LinearLayout style="@style/SettingCard">
+
+                <TextView
+                    style="@style/SettingLabel"
+                    android:text="@string/setting_rating" />
+
+                <Spinner
+                    android:id="@+id/spinner_rating"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="“无限制级”为默认全年龄内容；“混合”同时显示全年龄与限制级；“纯限制级”仅显示限制级内容。选择后两者需要年满 18 岁确认。"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <!-- 网络调试 -->
+            <TextView
+                style="@style/SettingCategory"
+                android:text="@string/cat_debug" />
+
+            <LinearLayout style="@style/SettingCard">
+
+                <Button
+                    android:id="@+id/btn_test_dns"
+                    style="@style/SettingButton"
+                    android:text="@string/btn_test_dns" />
+
+                <Button
+                    android:id="@+id/btn_view_ip_pool"
+                    style="@style/SettingButton"
+                    android:text="@string/btn_view_ip_pool" />
+
+                <TextView
+                    style="@style/SettingLabel"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/hint_ip_config_url" />
+
+                <EditText
+                    android:id="@+id/ip_config_url"
+                    style="@style/SettingEdit"
+                    android:hint="https://example.com/pixiv_ips.json" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btn_update_ip_pool"
+                        style="@style/SettingButtonHalf"
+                        android:text="@string/btn_update_ip_pool" />
+
+                    <Button
+                        android:id="@+id/btn_reset_ip_pool"
+                        style="@style/SettingButtonHalf"
+                        android:text="@string/btn_reset_default" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- 网络与直连 -->
+            <TextView
+                style="@style/SettingCategory"
+                android:text="@string/cat_network" />
+
+            <LinearLayout style="@style/SettingCard">
+
+                <TextView
+                    style="@style/SettingLabel"
+                    android:text="@string/setting_api_base" />
+
+                <EditText
+                    android:id="@+id/api_base"
+                    style="@style/SettingEdit"
+                    android:hint="https://app-api.pixiv.net" />
+
+                <TextView
+                    style="@style/SettingLabel"
+                    android:layout_marginTop="12dp"
+                    android:text="图片代理地址" />
+
+                <EditText
+                    android:id="@+id/img_proxy"
+                    style="@style/SettingEdit"
+                    android:hint="例如 https://i.pixiv.re" />
+
+                <CheckBox
+                    android:id="@+id/direct_mode"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/setting_direct_mode"
+                    android:textColor="@color/text_primary" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/setting_direct_mode_summary"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+
+                <TextView
+                    style="@style/SettingLabel"
+                    android:layout_marginTop="12dp"
+                    android:text="DoH 地址" />
+
+                <EditText
+                    android:id="@+id/doh_url"
+                    style="@style/SettingEdit"
+                    android:hint="https://1.1.1.1/dns-query" />
+
+                <Button
+                    android:id="@+id/btn_save_network"
+                    style="@style/SettingButton"
+                    android:text="@string/btn_save" />
+            </LinearLayout>
+
+            <!-- 代理 -->
+            <TextView
+                style="@style/SettingCategory"
+                android:text="@string/cat_proxy" />
+
+            <LinearLayout style="@style/SettingCard">
+
+                <CheckBox
+                    android:id="@+id/cb_proxy_enabled"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/setting_proxy_enabled"
+                    android:textColor="@color/text_primary" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/setting_proxy_enabled_summary"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+
+                <TextView
+                    style="@style/SettingLabel"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/setting_proxy_host" />
+
+                <EditText
+                    android:id="@+id/proxy_host"
+                    style="@style/SettingEdit"
+                    android:hint="@string/hint_proxy_host" />
+
+                <TextView
+                    style="@style/SettingLabel"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/setting_proxy_port" />
+
+                <EditText
+                    android:id="@+id/proxy_port"
+                    style="@style/SettingEdit"
+                    android:hint="@string/hint_proxy_port"
+                    android:inputType="number" />
+
+                <Button
+                    android:id="@+id/btn_toggle_proxy_auth"
+                    style="@style/SettingButton"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/btn_show_proxy_auth" />
+
+                <LinearLayout
+                    android:id="@+id/proxy_auth_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/SettingLabel"
+                        android:layout_marginTop="12dp"
+                        android:text="@string/setting_proxy_username" />
+
+                    <EditText
+                        android:id="@+id/proxy_username"
+                        style="@style/SettingEdit"
+                        android:hint="@string/hint_proxy_username" />
+
+                    <TextView
+                        style="@style/SettingLabel"
+                        android:layout_marginTop="12dp"
+                        android:text="@string/setting_proxy_password" />
+
+                    <EditText
+                        android:id="@+id/proxy_password"
+                        style="@style/SettingEdit"
+                        android:hint="@string/hint_proxy_password"
+                        android:inputType="textPassword" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btn_test_proxy"
+                    style="@style/SettingButton"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/btn_test_proxy" />
+
+                <Button
+                    android:id="@+id/btn_save_proxy"
+                    style="@style/SettingButton"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/btn_save_proxy" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/proxy_help_text"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <!-- 关于 -->
+            <TextView
+                style="@style/SettingCategory"
+                android:text="@string/cat_about" />
+
+            <LinearLayout style="@style/SettingCard">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/about_content"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>
